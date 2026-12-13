@@ -2,9 +2,11 @@
 
 Explore international trade, foreign direct investment and industrial supply chains on a rotating globe and an interactive industry map. Follow a route, compare years, or open a sector to see who buys from whom.
 
-**[Download the offline app](https://github.com/lida0407/capital-atlas/releases/download/v1.0.0/Capital-Atlas.html)** · [Film series](#film-series) · [Data sources](#coverage-and-interpretation) · [Build locally](#rebuild-and-test)
+**[Open Capital Atlas online](https://lida0407.github.io/capital-atlas/)** · [Go straight to the globe](https://lida0407.github.io/capital-atlas/#globe) · [Download the offline app](https://github.com/lida0407/capital-atlas/releases/download/v1.0.0/Capital-Atlas.html)
 
-Save the HTML file and open it in a recent browser. The app includes the maps, data and interface fonts. Only external citations require internet access. This educational snapshot was prepared on 13 December 2026.
+[Film series](#film-series) · [Data sources](#coverage-and-interpretation) · [Build locally](#rebuild-and-test)
+
+The online version opens on the industry map. To use the app offline, save the HTML file and open it in a recent browser. The app includes the maps, data and interface fonts. Only external citations require internet access. This educational snapshot was prepared on 13 December 2026.
 
 ![Capital Atlas showing industrial purchases in the Chinese ink style](Preview.png)
 
