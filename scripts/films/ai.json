@@ -1,0 +1,77 @@
+{
+  "source": "Stanford AI Index 2026, Quid, chapter 4 figures 4.2.1, 4.2.2, 4.2.8, 4.2.17",
+  "unit": "billion current USD",
+  "global": {
+    "2017": 25.72,
+    "2018": 43.1,
+    "2019": 58.18,
+    "2020": 73.79,
+    "2021": 145.4,
+    "2022": 113.01,
+    "2023": 104.34,
+    "2024": 151.48,
+    "2025": 344.66
+  },
+  "countries2025": {
+    "USA": 285.88,
+    "CHN": 12.41,
+    "GBR": 5.9,
+    "FRA": 4.36,
+    "CAN": 4.28,
+    "IND": 4.09,
+    "DEU": 3.89,
+    "ISR": 3.58,
+    "AUS": 2.52,
+    "SAU": 2.03,
+    "SGP": 1.82,
+    "KOR": 1.78,
+    "BEL": 1.2,
+    "JPN": 1.11,
+    "SWE": 0.97
+  },
+  "areas2025": {
+    "AI infrastructure, models, research and governance": 143.22,
+    "Data management and processing": 31.58,
+    "Medical and healthcare": 11.75,
+    "Cloud computing": 10.31,
+    "Cybersecurity and data protection": 8.42,
+    "Robotics": 7.84,
+    "Semiconductors": 4.4
+  },
+  "update2026": {
+    "unit": "billion current USD",
+    "venture": {
+      "source": "Crunchbase, monthly funding reports for October and November 2026",
+      "octoberDeepSeek": 15.9,
+      "novemberAI": 37,
+      "novemberAIshare": 75
+    },
+    "IT": {
+      "source": "Gartner, October 2026, Table 1",
+      "total": 6391,
+      "segments": {
+        "IT services": 1557,
+        "Software": 1464,
+        "Communications services": 1352,
+        "Data center systems": 879,
+        "Devices": 847,
+        "Infrastructure as a service": 292
+      }
+    },
+    "AI": {
+      "source": "Gartner, November 2026, Table 1",
+      "total": 2746,
+      "segments": {
+        "AI infrastructure": 1563,
+        "AI services": 576,
+        "AI software": 458,
+        "AI cybersecurity": 51,
+        "Agents and assistants": 30,
+        "Generative AI models": 28,
+        "Data science and ML platforms": 26,
+        "AI app development platforms": 10,
+        "AI data": 3
+      }
+    }
+  }
+}

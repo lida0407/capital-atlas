@@ -1,0 +1,95 @@
+import { browser, p, errors, snap, ranked } from "./check.mjs";
+import assert from "node:assert/strict";
+p.setDefaultTimeout(3500);
+const el = (a) => p.locator('[data-do="' + a + '"]:visible').first();
+const click = (a) => el(a).click();
+const has = async (s, selector = "#panel") =>
+  assert.ok(
+    (await p.innerText(selector)).includes(s),
+    s + " not found in " + (await p.innerText(selector)),
+  );
+const year = async (y) => {
+  await click("date");
+  await p.fill("#year", String(y));
+  await p.press("#year", "Enter");
+};
+try {
+  await has("$1.58T");
+  await click("currency");
+  await click("original");
+  await has("$1.62T");
+  await click("currency");
+  await click("real");
+  await click("country:USA");
+  await has("United States");
+  await snap("usa");
+  await click("pair:JPN");
+  await has("Japan → United States", "#modal");
+  await snap("route");
+  await click("year:2024");
+  await has("United States");
+  await click("filings:USA");
+  await has("Filing cities");
+  await click("all");
+  await click("city:Santa Clara");
+  await has("Technology");
+  await click("group:Technology");
+  await click("group:Software");
+  await click("group:Cybersecurity");
+  await has("Network security");
+  await click("group:Network security");
+  await click("firm:1327567");
+  await has("Palo Alto Networks");
+  await snap("firm");
+  await click("home");
+  await year(1800);
+  await has("21 economies");
+  await snap("early");
+  await year(1827);
+  await has("Historical trade");
+  await year(1900);
+  await snap("trade");
+  await year(2025);
+  await has("Net FDI");
+  await year(2026);
+  await has(ranked ? "Combined sales" : "Sample revenue");
+  await click("prev");
+  await has("Net FDI");
+  await click("search");
+  await p.fill("#query", "Warsaw");
+  await p.press("#query", "Enter");
+  await has(ranked ? "Warsaw" : "Metro GDP");
+  await snap("warsaw");
+  await click("layers");
+  await p.locator('#modal [data-do="layer:firms"]').click();
+  await click("group:Technology");
+  await click("group:Software");
+  await click("group:Cybersecurity");
+  await snap("security");
+  await click("home");
+  await click("play");
+  await has("1800", "#transport");
+  await p.waitForTimeout(1200);
+  await click("play");
+  await has("1801", "#transport");
+  await click("home");
+  await p.setViewportSize({ width: 1280, height: 720 });
+  await snap("small");
+  await p.waitForTimeout(500);
+  await p.mouse.dblclick(606, 289, { delay: 30 });
+  await has(ranked ? "Ranked cities" : "Filing cities");
+  await click("home");
+  const [dl] = await Promise.all([p.waitForEvent("download"), click("csv")]);
+  assert.equal(dl.suggestedFilename(), "atlas-fdi-2025.csv");
+  await p.setViewportSize({ width: 390, height: 844 });
+  if (ranked) await click("layer:index");
+  await click("layer:metro");
+  await click("all");
+  await p.fill("#query", "Paris");
+  await p.press("#query", "Enter");
+  await has("Paris");
+  assert.equal(errors.length, 0);
+  console.log("Checks passed");
+} finally {
+  await browser.close();
+}

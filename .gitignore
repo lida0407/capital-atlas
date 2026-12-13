@@ -1,0 +1,26 @@
+raw/
+node_modules/
+.DS_Store
+__pycache__/
+.ruff_cache/
+
+# Local data add-ons and generated offline bundles
+/src/rankings.json
+/Capital Atlas.html
+.env
+.env.*
+*.pem
+*.key
+/Films/*/assets/
+/Films/*/index.html
+/Films/*/.*/
+/Films/*/AGENTS.md
+/Films/*/CLAUDE.md
+/Films/*/hyperframes.json
+/Films/*/package.json
+/Films/*/meta.json
+/Films/previous/
+/Films/review/
+/Films/*.mp4
+/*-film/
+/scripts/films/gsap.min.js

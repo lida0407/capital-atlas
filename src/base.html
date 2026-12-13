@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Capital Atlas · Global flows</title>
+    <style>
+      /*css*/
+    </style>
+  </head>
+  <body>
+    <header>
+      <button id="brand" data-do="home">
+        <svg width="38" height="38" viewBox="-20 -20 40 40" id="mark"></svg
+        >Capital Atlas
+      </button>
+      <nav id="nav"></nav>
+      <div class="headTools">
+        <div class="tools" id="tools"></div>
+        <label id="langLabel"
+          ><span id="langShort">EN</span
+          ><select id="lang" aria-label="Language">
+            <option value="en">English</option>
+            <option value="de">Deutsch</option>
+            <option value="ja">日本語</option>
+            <option value="zh">简体中文</option>
+            <option value="pl">Polski</option>
+          </select></label
+        >
+      </div>
+    </header>
+    <main>
+      <div id="map">
+        <canvas id="earth"></canvas
+        ><canvas
+          id="sand"
+          aria-label="Rotatable globe. Drag to rotate and scroll to zoom. Select a country to explore."
+        ></canvas>
+        <div id="tooltip" hidden></div>
+      </div>
+      <aside id="panel"></aside>
+      <div id="controls"></div>
+      <div id="legend"></div>
+      <div id="notice" role="status" hidden></div>
+      <div id="hint"></div>
+    </main>
+    <section id="industry" aria-label="Industry map">
+      <aside id="industryPanel"></aside>
+      <div id="field">
+        <canvas id="landscape" aria-hidden="true"></canvas>
+        <div class="ioBar">
+          <label class="paperChoice">
+            <select aria-label="Drawing style" id="drawing">
+              <option value="ink">Chinese ink · 写意</option>
+              <option value="silk">Gongbi · 工笔</option>
+              <option value="print">Risograph</option>
+              <option value="night">Night atlas</option>
+            </select>
+          </label>
+          <div id="ioSummary"></div>
+          <div id="density"></div>
+        </div>
+        <div id="graph">
+          <canvas id="threads" aria-hidden="true"></canvas>
+          <div id="industryNodes"></div>
+          <div id="threadTip" hidden></div>
+        </div>
+        <div class="ioBottom">
+          <div class="explain">
+            <span class="ioArrow">⟶</span>Buyer to supplier
+            <span class="gesture"> · Double-click to expand</span>
+          </div>
+          <div id="ioButtons"></div>
+        </div>
+      </div>
+    </section>
+    <footer id="networkTime">
+      <div id="ioTransport"></div>
+      <div id="iyears">
+        <div class="imarks"></div>
+        <div class="itrack"></div>
+        <input
+          aria-label="Industry year"
+          type="range"
+          min="2000"
+          max="2014"
+          id="iyear"
+        />
+      </div>
+      <button id="ioSpeed" data-do="io:speed" title="Playback speed">1×</button>
+    </footer>
+    <footer id="geoTime">
+      <div id="transport"></div>
+      <div id="time">
+        <div id="ticks"></div>
+        <div id="rail"><i></i></div>
+        <input
+          aria-label="Year"
+          type="range"
+          min="1800"
+          max="2026"
+          id="range"
+        />
+      </div>
+      <button id="speed" data-do="speed" title="Playback speed">1×</button>
+    </footer>
+    <dialog id="modal"></dialog>
+    <script>
+      /*js*/
+    </script>
+  </body>
+</html>

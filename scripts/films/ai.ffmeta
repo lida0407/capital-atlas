@@ -1,0 +1,74 @@
+;FFMETADATA1
+title=Capital Atlas EP00 · From Punch Cards to AI
+artist=Capital Atlas
+comment=Selected IT and AI milestones from 1890 onward. Sources include Stanford AI Index, Quid, Crunchbase and Gartner. The 2026 spending figures are forecasts.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=12000
+title=What IT covers
+[CHAPTER]
+TIMEBASE=1/1000
+START=12000
+END=24000
+title=From punched cards to mainframes
+[CHAPTER]
+TIMEBASE=1/1000
+START=24000
+END=36000
+title=PCs, the web and cloud computing
+[CHAPTER]
+TIMEBASE=1/1000
+START=36000
+END=48000
+title=From computer vision to ChatGPT
+[CHAPTER]
+TIMEBASE=1/1000
+START=48000
+END=56000
+title=How AI works
+[CHAPTER]
+TIMEBASE=1/1000
+START=56000
+END=64000
+title=AI in a card payment
+[CHAPTER]
+TIMEBASE=1/1000
+START=64000
+END=70000
+title=What counts as private AI investment
+[CHAPTER]
+TIMEBASE=1/1000
+START=70000
+END=80000
+title=Global investment from 2017 to 2025
+[CHAPTER]
+TIMEBASE=1/1000
+START=80000
+END=88000
+title=AI investment by focus area
+[CHAPTER]
+TIMEBASE=1/1000
+START=88000
+END=101000
+title=AI investment by country
+[CHAPTER]
+TIMEBASE=1/1000
+START=101000
+END=107000
+title=October 2026 · A funding round in China
+[CHAPTER]
+TIMEBASE=1/1000
+START=107000
+END=113000
+title=November 2026 · Global AI venture funding
+[CHAPTER]
+TIMEBASE=1/1000
+START=113000
+END=121000
+title=2026 · Worldwide IT spending forecast
+[CHAPTER]
+TIMEBASE=1/1000
+START=121000
+END=134000
+title=2026 · Worldwide AI spending forecast

@@ -1,0 +1,41 @@
+1327567|Palo Alto Networks|Technology/Software/Cybersecurity/Network security
+1262039|Fortinet|Technology/Software/Cybersecurity/Network security
+1535527|CrowdStrike|Technology/Software/Cybersecurity/Endpoint security
+1713683|Zscaler|Technology/Software/Cybersecurity/Cloud security
+1660134|Okta|Technology/Software/Cybersecurity/Identity
+1477333|Cloudflare|Technology/Software/Cybersecurity/Cloud security
+789019|Microsoft|Technology/Software/Enterprise software
+1108524|Salesforce|Technology/Software/Enterprise software
+796343|Adobe|Technology/Software/Creative tools
+1045810|Nvidia|Technology/Hardware/Semiconductors
+2488|AMD|Technology/Hardware/Semiconductors
+50863|Intel|Technology/Hardware/Semiconductors
+1046179|TSMC|Technology/Hardware/Semiconductors
+320193|Apple|Technology/Hardware/Consumer electronics
+1652044|Alphabet|Technology/Internet/Search
+1326801|Meta|Technology/Internet/Social networks
+1018724|Amazon|Consumer/Retail/E-commerce
+909832|Costco|Consumer/Retail/Wholesale
+104169|Walmart|Consumer/Retail/Supermarkets
+21344|Coca-Cola|Consumer/Beverages/Soft drinks
+829224|Starbucks|Consumer/Beverages/Coffee
+1318605|Tesla|Industrials/Automotive/Electric vehicles
+37996|Ford|Industrials/Automotive/Cars
+18230|Caterpillar|Industrials/Machinery/Construction
+34088|ExxonMobil|Energy/Oil and gas/Integrated
+93410|Chevron|Energy/Oil and gas/Integrated
+1403161|Visa|Finance/Payments/Card networks
+1141391|Mastercard|Finance/Payments/Card networks
+1633917|PayPal|Finance/Payments/Digital wallets
+200406|Johnson & Johnson|Healthcare/Pharmaceuticals/Medicines
+78003|Pfizer|Healthcare/Pharmaceuticals/Medicines
+1467373|Accenture|Technology/Services/IT consulting
+1175454|Corpay|Finance/Payments/Commercial payments
+1594805|Shopify|Technology/Software/Commerce
+1015922|Check Point|Technology/Software/Cybersecurity/Network security
+1123799|Wipro|Technology/Services/IT consulting
+1067491|Infosys|Technology/Services/IT consulting
+1114448|Novartis|Healthcare/Pharmaceuticals/Medicines
+1306965|Shell|Energy/Oil and gas/Integrated
+313807|BP|Energy/Oil and gas/Integrated
+1090872|Agilent|Healthcare/Diagnostics/Instruments
